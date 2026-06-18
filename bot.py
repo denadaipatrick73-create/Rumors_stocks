@@ -21,8 +21,8 @@ logging.basicConfig(
 logger = logging.getLogger(__name__)
 
 # Carica token da variabili d'ambiente
-TELEGRAM_TOKEN = os.getenv("TELEGRAM_TOKEN", "IL_TUO_TOKEN_QUI")
-FINNHUB_KEY    = os.getenv("FINNHUB_KEY",    "LA_TUA_APIKEY_QUI")
+TELEGRAM_TOKEN = os.getenv("TELEGRAM_TOKEN", "8892729477:AAFNLQT5vpra9at5-w7_v9_c6j7Z1gyYK6U)
+FINNHUB_KEY    = os.getenv("FINNHUB_KEY",    "d8pt2j9r01qtgb4j5glgd8pt2j9r01qtgb4j5gm0")
 
 monitor = StockMonitor(FINNHUB_KEY)
 
